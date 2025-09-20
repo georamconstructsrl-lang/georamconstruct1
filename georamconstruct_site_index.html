@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>GEORAM CONSTRUCT — Servicii Profesionale de Construcții</title>
+  <meta name="description" content="GEORAM CONSTRUCT — construcții, renovări, finisaje interioare și exterioare. Montaj gresie, șape, beton, tencuieli, zugrăveli, rigips și altele." />
+  <style>
+    :root{
+      --muted:#ccc;
+      --container:1200px;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      background:linear-gradient(135deg,
+        #2c003e,
+        #8a2be2,
+        #0a2a66,
+        #cc5500,
+        #3d0c5c,
+        #ff6600
+      );
+      background-size:600% 600%;
+      animation:gradientBG 35s ease infinite;
+      color:white;
+      line-height:1.5;
+      overflow-x:hidden;
+      overflow-y:auto;
+      height:100vh;
+    }
+    @keyframes gradientBG{
+      0%{background-position:0% 50%}
+      50%{background-position:100% 50%}
+      100%{background-position:0% 50%}
+    }
+
+    .dvd-logo{
+      position:fixed;
+      top:50px;
+      left:50px;
+      width:45px;
+      height:45px;
+      background:linear-gradient(180deg,#0b69c7,#d62828);
+      color:white;
+      font-weight:800;
+      font-size:16px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      border-radius:12px;
+      z-index:9999;
+      cursor:grab;
+      transition:background 0.5s ease, transform 0.5s ease;
+    }
+
+    .particle{
+      position:fixed;
+      width:14px;
+      height:14px;
+      pointer-events:none;
+      animation:fall 1.2s linear forwards;
+      background-size:contain;
+      background-repeat:no-repeat;
+      font-size:14px;
+    }
+
+    @keyframes fall{
+      to{transform:translateY(120px) rotate(180deg);opacity:0}
+    }
+
+    .wrap{max-width:var(--container);margin:0 auto;padding:28px}
+
+    header{background:#083170;color:white;padding:22px 0;border-radius:10px}
+    .brand{display:flex;align-items:center;gap:16px}
+    .site-title{font-size:18px;font-weight:700;letter-spacing:0.6px}
+    .site-sub{font-size:13px;opacity:0.9}
+
+    nav{margin-left:auto}
+    .cta-btn{background:#d62828;color:white;padding:10px 14px;border-radius:8px;text-decoration:none;font-weight:700;transition:0.3s}
+    .cta-btn:hover{background:#ff7a00}
+
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:32px;align-items:center;padding:36px 0}
+    .hero h1{font-size:28px;margin:0 0 12px;color:#ff7a00}
+    .hero p{margin:0 0 18px;color:var(--muted)}
+    .card{background:#111;padding:20px;border-radius:12px;color:white;box-shadow:0 8px 24px rgba(0,0,0,0.3)}
+
+    .services{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:20px}
+    .service-item{background:#111;padding:22px;border-radius:14px}
+    .service-item h3{margin:0 0 8px;font-size:18px;color:#ff7a00}
+    .service-item p{margin:6px 0 0;color:var(--muted);font-size:15px}
+
+    .contact{background:#083170;padding:18px;border-radius:10px;display:flex;gap:18px;align-items:center;color:white;margin-top:30px}
+    .contact .info{flex:1}
+    .contact .form{width:340px}
+    .form input,.form textarea{width:100%;padding:10px;border:1px solid #444;border-radius:8px;margin-bottom:8px;background:#222;color:white}
+    .form button{background:#d62828;color:white;border:none;padding:10px 12px;border-radius:8px;width:100%;font-weight:700;cursor:pointer;transition:0.3s}
+    .form button:hover{background:#ff7a00}
+
+    footer{margin-top:26px;padding:18px 0;color:var(--muted);font-size:14px;text-align:center}
+
+    @media (max-width:980px){
+      .hero{grid-template-columns:1fr}
+      .services{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <div class="dvd-logo">GC</div>
+  <div class="wrap">
+    <header class="brand">
+      <div>
+        <div class="site-title">GEORAM CONSTRUCT</div>
+        <div class="site-sub">Servicii Profesionale de Construcții, Renovări și Finisaje</div>
+      </div>
+      <nav>
+        <a href="#contact" class="cta-btn">Contactați-ne</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <h1>Bun venit la GEORAM CONSTRUCT</h1>
+        <p>GEORAM CONSTRUCT este partenerul dumneavoastră de încredere în lucrări de construcții și amenajări interioare și exterioare. Cu o echipă de meseriași calificați și experiență dovedită, oferim servicii complete la cele mai înalte standarde.</p>
+      </div>
+    </section>
+
+    <section class="services">
+      <div class="service-item">
+        <h3>🔹 Montaj Gresie și Faianță</h3>
+        <p>Lucrări profesionale pentru băi, bucătării, terase, balcoane și spații comerciale. Placări decorative și soluții moderne pentru interior și exterior. Finisaje precise și rezistente în timp.</p>
+      </div>
+      <div class="service-item">
+        <h3>🔹 Șape mecanizate și clasice</h3>
+        <p>Execuție rapidă și uniformă, pentru pardoseli perfect nivelate. Șape autonivelante, mecanizate sau tradiționale. Soluții adaptate oricărui tip de proiect.</p>
+      </div>
+      <div class="service-item">
+        <h3>🔹 Lucrări cu ciment și beton</h3>
+        <p>Turnări de platforme, trotuare, fundații și plăci de beton. Beton amprentat sau decorativ pentru exterior. Reparații și consolidări structurale.</p>
+      </div>
+      <div class="service-item">
+        <h3>🔹 Decopertări și demolări</h3>
+        <p>Îndepărtarea finisajelor vechi: gresie, faianță, parchet, tencuieli. Demolări interioare și exterioare, executate în siguranță. Gestionarea responsabilă a deșeurilor.</p>
+      </div>
+      <div class="service-item">
+        <h3>🔹 Tencuieli și gleturi</h3>
+        <p>Tencuieli mecanizate sau manuale pentru pereți uniformi și rezistenți. Gleturi pe bază de ipsos sau ciment, pentru finisaj perfect. Pregătirea pereților pentru zugrăveli sau placări.</p>
+      </div>
+      <div class="service-item">
+        <h3>🔹 Zugrăveli și finisaje decorative</h3>
+        <p>Aplicare lavabilă, vopsele decorative, tapet sau efecte moderne. Finisaje uniforme, curate și durabile. Consiliere pentru alegerea culorilor și materialelor potrivite.</p>
+      </div>
+      <div class="service-item">
+        <h3>🔹 Rigips și compartimentări</h3>
+        <p>Plafoane false, pereți despărțitori, scafe decorative. Soluții de izolație fonică și termică. Design modern, adaptat nevoilor clientului.</p>
+      </div>
+      <div class="service-item">
+        <h3>🔹 Pardoseli și finisaje speciale</h3>
+        <p>Montaj parchet laminat, masiv sau stratificat. Pardoseli din vinil, linoleum sau mochetă. Hidroizolații pentru băi, subsoluri și terase.</p>
+      </div>
+      <div class="service-item">
+        <h3>🔹 Amenajări exterioare</h3>
+        <p>Pavaje din pavele sau beton amprentat. Izolații termice și hidroizolații pentru fațade. Construcții de garduri, alei și lucrări de finisaj exterioare.</p>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="info">
+        <h3>Contactați-ne</h3>
+        <p>Telefon: 0737196408<br>Telefon: 0729171349<br>Email: georamconstruct.srl@gmail.com</p>
+      </div>
+      <div class="form">
+        <input type="text" placeholder="Nume">
+        <input type="email" placeholder="Email">
+        <textarea placeholder="Mesaj"></textarea>
+        <button>Trimite</button>
+      </div>
+    </section>
+
+    <footer>
+      © 2025 GEORAM CONSTRUCT. Toate drepturile rezervate.
+    </footer>
+  </div>
+
+  <script>
+    const dvdLogo = document.querySelector('.dvd-logo');
+    let x = 50, y = 50;
+    let dx = 2, dy = 2;
+    let scale = 1;
+    let rotation = 0;
+
+    const rainbowColors = [
+      {color:'linear-gradient(180deg, red, orange)', type:'petal'},
+      {color:'linear-gradient(180deg, orange, yellow)', type:'coin'},
+      {color:'linear-gradient(180deg, yellow, green)', type:'coin'},
+      {color:'linear-gradient(180deg, green, blue)', type:'leaf'},
+      {color:'linear-gradient(180deg, blue, indigo)', type:'water'},
+      {color:'linear-gradient(180deg, indigo, violet)', type:'star'},
+      {color:'linear-gradient(180deg, white, lightgray)', type:'cloud'}
+    ];
+
+    let isDragging = false;
+    let lastMouseX = 0;
+    let lastMouseY = 0;
+
+    dvdLogo.addEventListener('mousedown', (e) => {
+      isDragging = true;
+      lastMouseX = e.clientX;
+      lastMouseY = e.clientY;
+      dvdLogo.style.cursor = 'grabbing';
+    });
+
+    document.addEventListener('mouseup', () => {
+      isDragging = false;
+      dvdLogo.style.cursor = 'grab';
+    });
+
+    document.addEventListener('mousemove', (e) => {
+      if (isDragging) {
+        const dxMouse = e.clientX - lastMouseX;
+        const dyMouse = e.clientY - lastMouseY;
+        x += dxMouse;
+        y += dyMouse;
+        dvdLogo.style.left = x + 'px';
+        dvdLogo.style.top = y + 'px';
+
+        if (Math.abs(dxMouse) > 15 || Math.abs(dyMouse) > 15) {
+          changeGCColor(e.clientX, e.clientY);
+        }
+
+        dx = dxMouse * 0.5;
+        dy = dyMouse * 0.5;
+
+        lastMouseX = e.clientX;
+        lastMouseY = e.clientY;
+      }
+    });
+
+    function spawnParticles(cx, cy, type) {
+      for (let i=0;i<5;i++){
+        const p = document.createElement('div');
+        p.className = 'particle';
+        p.style.left = (cx + (Math.random()*20-10)) + 'px';
+        p.style.top = (cy + (Math.random()*20-10)) + 'px';
+
+        if(type==='coin'){p.textContent='🪙'}
+        else if(type==='petal'){p.textContent='🌺'}
+        else if(type==='leaf'){p.textContent='🍃'}
+        else if(type==='water'){p.textContent='💧'}
+        else if(type==='cloud'){p.textContent='☁️'}
+        else if(type==='star'){p.textContent='✨'}
+
+        document.body.appendChild(p);
+        setTimeout(()=>p.remove(),1200);
+      }
+    }
+
+    function animate() {
+      if (!isDragging) {
+        const vw = window.innerWidth;
+        const vh = window.innerHeight;
+        const rect = dvdLogo.getBoundingClientRect();
+
+        x += dx;
+        y += dy;
+
+        if (x + rect.width >= vw || x <= 0) {
+          dx = -dx;
+          triggerEffects(x,y);
+        }
+        if (y + rect.height >= vh || y <= 0) {
+          dy = -dy;
+          triggerEffects(x,y);
+        }
+
+        if (scale < 1) {
+          scale += 0.002;
+          if (scale > 1) scale = 1;
+        }
+
+        rotation += 1;
+        if (rotation >= 360) rotation = 0;
+
+        dvdLogo.style.left = x + 'px';
+        dvdLogo.style.top = y + 'px';
+        dvdLogo.style.transform = `scale(${scale}) rotate(${rotation}deg)`;
+      }
+      requestAnimationFrame(animate);
+    }
+
+    function triggerEffects(cx,cy) {
+      changeGCColor(cx,cy);
+      shrinkEffect();
+    }
+
+    function changeGCColor(cx,cy) {
+      const random = rainbowColors[Math.floor(Math.random() * rainbowColors.length)];
+      dvdLogo.style.background = random.color;
+      spawnParticles(cx, cy, random.type);
+    }
+
+    function shrinkEffect() {
+      scale = 0.6;
+    }
+
+    animate();
+  </script>
+</body>
+</html>
